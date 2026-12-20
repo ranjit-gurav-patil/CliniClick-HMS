@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" width="240" height="52" role="img" aria-label="Dysonway HMS">
+  <defs>
+    <linearGradient id="dwShield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="55%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="dwPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#99f6e4"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem mark: precision rounded hex-shield with subtle medical cross & ECG pulse -->
+  <g transform="translate(2, 2)">
+    <rect x="0" y="0" width="48" height="48" rx="13" fill="url(#dwShield)"/>
+    <rect x="1.25" y="1.25" width="45.5" height="45.5" rx="11.75" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+    <!-- Architectural medical cross -->
+    <path d="M20 10.5C20 9.67 20.67 9 21.5 9H26.5C27.33 9 28 9.67 28 10.5V20H37.5C38.33 20 39 20.67 39 21.5V26.5C39 27.33 38.33 28 37.5 28H28V37.5C28 38.33 27.33 39 26.5 39H21.5C20.67 39 20 38.33 20 37.5V28H10.5C9.67 28 9 27.33 9 26.5V21.5C9 20.67 9.67 20 10.5 20H20V10.5Z" fill="#ffffff" fill-opacity="0.16"/>
+    <!-- Precision geometric D-pulse lifeline -->
+    <path d="M9.5 24.5H16.5L20 16.5L24.5 31.5L28.5 21L31.5 24.5H38.5" fill="none" stroke="url(#dwPulse)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="38.5" cy="24.5" r="2.1" fill="#ffffff"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="62" y="29" font-family="Inter, 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6" fill="#0f172a">Dyson<tspan fill="#0f766e">way</tspan></text>
+  <rect x="62" y="34" width="38" height="14" rx="4" fill="#0f766e" fill-opacity="0.1"/>
+  <text x="81" y="44" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="800" letter-spacing="1.2" fill="#0f766e">HMS</text>
+  <text x="106" y="44" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.4" fill="#64748b">ENTERPRISE</text>
+</svg>

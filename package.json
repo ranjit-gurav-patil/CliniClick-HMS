@@ -1,36 +1,19 @@
 {
-  "name": "cliniclick-frontend",
+  "name": "dysonway-hms",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
-  "homepage": "https://ranjit-gurav-patil.github.io/CliniClick-HMS/",
-  "type": "module",
- "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build",        
-    "deploy": "gh-pages -d dist"         
+  "description": "Dysonway HMS - Enterprise Modular Hospital Management System",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "db:init": "npm --prefix server run db:init",
+    "db:seed": "npm --prefix server run db:seed",
+    "db:indexes": "npm --prefix server run db:indexes"
   },
-  "dependencies": {
-    "axios": "^1.16.1",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "react-router-dom": "^7.15.1"
-  },
-  "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.1",
-    "autoprefixer": "^10.5.0",
-    "eslint": "^10.3.0",
-    "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.2",
-    "gh-pages": "^6.3.0",
-    "globals": "^17.6.0",
-    "postcss": "^8.5.15",
-    "tailwindcss": "^3.4.19",
-    "vite": "^8.0.12"
+  "engines": {
+    "node": ">=20.0.0"
   }
 }
